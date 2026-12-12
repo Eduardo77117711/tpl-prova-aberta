@@ -1,0 +1,5 @@
+vetores/
+*.vcd
+sim6
+sim8
+__pycache__/
