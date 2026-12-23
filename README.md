@@ -106,3 +106,19 @@ O que permanece quando tudo muda.
 | INPI BR 51 2026 009969-2 | INPI | declaração do autor; link não conferido hoje |
 
 Modelos de linguagem podem errar, mas que a pergunta seja o caminho da sua resposta.
+
+### Registro de cada afirmação no tempo de Planck
+
+Cálculo: t = (instante − 13/10/2026 03:21:03,469 UTC) ÷ t_P, com t_P = 5,391247 × 10⁻⁴⁴ s (CODATA 2018, NIST · https://doi.org/10.1103/RevModPhys.93.025010). Todas registradas no mesmo instante.
+
+- A1 · ML-KEM = FIPS 203 · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+- A2 · ML-KEM vem de CRYSTALS-KYBER · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+- A3 · SHA-3 e SHAKE = FIPS 202 · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+- A4 · Ascon-Hash256 = SP 800-232 · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+- A5 · Projetistas do Ascon: Dobraunig, Eichlseder, Mendel, Schläffer · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+- A6 · Vetores ML-KEM e SHA-3 · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+- A7 · Vetores Ascon · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+- A8 · Execução de 12/12/2026 · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+- A9 · INPI BR 51 2026 009969-2 · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+
+Com link de instituição: 7/9 = 77.8% (Wilson 95%: 45.3% a 93.7%).
