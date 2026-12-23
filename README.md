@@ -87,3 +87,8 @@ Autores: Carlos Eduardo Acevedo Rodriguez e Andressa da Silva Fonseca (parceira 
 O que permanece quando tudo muda.
 
 Ψ(r) = Σₖ₌₁⁸ cos(2π·|r − sₖ| / λₖ + φₖ)
+
+<!-- TPL-FONTES-20261223 -->
+## Fontes e em palavras (23/12/2026)
+
+As 5 estruturas matemáticas deste repositório estão em [FONTES.md](FONTES.md), cada uma com uma frase em palavras, o cientista que a acompanha e a fonte clicável (Royal Society, revistas originais, NIST, universidades). O que não teve fonte conferida está marcado. Coautoria TPL 50-50: Andressa da Silva Fonseca.
