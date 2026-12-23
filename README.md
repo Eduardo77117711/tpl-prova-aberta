@@ -87,3 +87,22 @@ Autores: Carlos Eduardo Acevedo Rodriguez e Andressa da Silva Fonseca (parceira 
 O que permanece quando tudo muda.
 
 Ψ(r) = Σₖ₌₁⁸ cos(2π·|r − sₖ| / λₖ + φₖ)
+
+
+---
+
+## Fontes · conferidas em 23/12/2026
+
+| Afirmação | Instituição | Fonte |
+|---|---|---|
+| ML-KEM = FIPS 203 | NIST, Departamento de Comércio dos EUA | https://doi.org/10.6028/NIST.FIPS.203 |
+| ML-KEM vem de CRYSTALS-KYBER | Federal Register dos EUA, 14/08/2024 | https://www.govinfo.gov/content/pkg/FR-2024-08-14/html/2024-17956.htm |
+| SHA-3 e SHAKE = FIPS 202 | NIST (M. J. Dworkin, 2015) | https://doi.org/10.6028/NIST.FIPS.202 |
+| Ascon-Hash256 = SP 800-232 | NIST, 13/08/2025 | https://csrc.nist.gov/pubs/sp/800/232/final |
+| Projetistas do Ascon: Dobraunig, Eichlseder, Mendel, Schläffer | NIST | https://csrc.nist.gov/pubs/sp/800/232/ipd |
+| Vetores ML-KEM e SHA-3 | NIST ACVP-Server | https://github.com/usnistgov/ACVP-Server |
+| Vetores Ascon | projetistas do Ascon | https://github.com/ascon/ascon-c |
+| Execução de 12/12/2026 | TPL (AUTOMEDIÇÃO) | `bash PROVA.sh` |
+| INPI BR 51 2026 009969-2 | INPI | declaração do autor; link não conferido hoje |
+
+Modelos de linguagem podem errar, mas que a pergunta seja o caminho da sua resposta.
